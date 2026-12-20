@@ -1,3 +1,2 @@
 latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,instrument,confidence,version,bright_ti5,frp,daynight,sensor,INSIDE_AREA,DISTANCE_BOUNDARY_KM,PRIORITY
--2.4388,133.13776,306.44,0.42,0.45,2026-12-15,1615,N20,VIIRS,n,2.0NRT,290.27,3.09,N,VIIRS_NOAA20_NRT,YES,,LOW
 -2.19482,132.65584,339.1,0.54,0.68,2026-12-17,520,N21,VIIRS,n,2.0NRT,282.19,9.84,D,VIIRS_NOAA21_NRT,YES,,LOW
